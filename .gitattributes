@@ -1,0 +1,2 @@
+evals/files/** linguist-vendored
+*.md linguist-detectable
