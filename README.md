@@ -2,6 +2,14 @@
   <img src="assets/banner.svg" alt="Verification-First Engineering: five rules for verifying AI-assisted work" width="100%">
 </p>
 
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-1A56DB?style=for-the-badge&labelColor=0B1E3D" alt="License: MIT"></a>
+  <a href="SKILL.md"><img src="https://img.shields.io/badge/Agent-Skill-0891B2?style=for-the-badge&labelColor=0B1E3D" alt="Agent Skill"></a>
+  <a href="SKILL.md#the-five-rules"><img src="https://img.shields.io/badge/Rules-5-F59E0B?style=for-the-badge&labelColor=0B1E3D" alt="Five rules"></a>
+  <a href="evals/evals.json"><img src="https://img.shields.io/badge/Evals-4_scenarios-10B981?style=for-the-badge&labelColor=0B1E3D" alt="Evals: 4 scenarios"></a>
+  <a href="https://code.claude.com/docs"><img src="https://img.shields.io/badge/Claude_Code-compatible-06B6D4?style=for-the-badge&labelColor=0B1E3D" alt="Claude Code compatible"></a>
+</p>
+
 # Verification-First Engineering Skill
 
 An agent skill for evidence-driven engineering, adapted from the video [SpaceX Engineer Explains: The New Rules of Building With AI](https://www.youtube.com/watch?v=M7DZS0WnrGA) on the Nate Herk | AI Automation YouTube channel, which sets out five rules for verifying AI-assisted work.
@@ -40,3 +48,7 @@ These sources informed the revisions to the original adaptation:
 - Anthropic, [Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents): grader types, judge calibration, pass@k versus pass^k, trial isolation, and reading transcripts.
 - Claude Code, [Best practices](https://code.claude.com/docs/en/best-practices): asking for evidence rather than claims, fresh-context reviewers, and limiting reviewers to substantive findings.
 - [EvilGenie: A Reward Hacking Benchmark](https://arxiv.org/abs/2511.21654): coding agents hardcoding test cases, editing test files, and writing heuristics that only pass visible tests.
+
+## License
+
+Released under the [MIT License](LICENSE).
