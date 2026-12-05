@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Verification-First Engineering: five rules for verifying AI-assisted work" width="100%">
+</p>
+
 # Verification-First Engineering Skill
 
 An agent skill for evidence-driven engineering, adapted from the video [SpaceX Engineer Explains: The New Rules of Building With AI](https://www.youtube.com/watch?v=M7DZS0WnrGA) on the Nate Herk | AI Automation YouTube channel, which sets out five rules for verifying AI-assisted work.
@@ -17,6 +21,7 @@ Example requests:
 - `SKILL.md`: activation description, five rules, execution workflow, verification and approval gates.
 - `references/verification-templates.md`: reusable acceptance-contract, feature-map, reviewer, rubric, correction-register, and evidence-report templates.
 - `references/verification-playbooks.md`: practical checks by deliverable type, including test strength, AI/ML and agentic systems.
+- `assets/`: README banner and GitHub social preview image, in the project palette (navy, blue, teal and cyan, with green and amber accents).
 - `evals/evals.json`: four test scenarios for the skill itself (a bug fix, a bulk email send that must be held for approval, a test that contradicts its requirement, and a typo fix that should get a light-touch response), with fixture projects in `evals/files/`. The format follows Anthropic's skill-creator.
 
 ## Source and scope
